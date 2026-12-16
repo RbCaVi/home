@@ -10,6 +10,7 @@ def delmodule(mod):
 delmodule('renderelements')
 
 import renderelements
+import transformer
 
 print("reloaded")
 
@@ -176,6 +177,11 @@ def rendertrees(trees, env):
             # ???
             pass
     return out
+
+def transform(f1, f2):
+    with open(os.path.join('src', f1)) as f1:
+        with open(os.path.join('src', f2)) as f2:
+            return transformer.transform(json.load(f1), json.load(f2))
 
 def readfile(file):
     # surrogateescape so i don't run into utf 8 encoding errors
