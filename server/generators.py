@@ -9,6 +9,7 @@ def delmodule(mod):
         del sys.modules[mod]
 
 delmodule('renderelements')
+delmodule('transformer')
 
 import renderelements
 import transformer
