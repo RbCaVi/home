@@ -2,6 +2,7 @@ import os
 import sys
 import json
 import pathlib
+import son
 
 def delmodule(mod):
     if mod in sys.modules:
@@ -16,23 +17,28 @@ print("reloaded")
 
 base = "rbcavi.github.io/home"
 
-def renderjs(f):
+def load(f):
     with open(os.path.join('src', f)) as f:
-        e = json.load(f)
+        return json.load(f)
+
+def sload(f):
+    with open(os.path.join('src', f)) as f:
+        return son.load(f)
+
+def renderjs(f):
+    e = load(f)
     if isinstance(e, list):
         return renderelements.renderelementsjs(e)
     return renderelements.renderelementjs(e)
 
 def renderhtml(f):
-    with open(os.path.join('src', f)) as f:
-        e = json.load(f)
+    e = load(f)
     if isinstance(e, list):
         return renderelements.renderelementshtml(e) + '\n<script>\n' + renderelements.rendervariableshtml(e) + '\n</script>'
     return renderelements.renderelementhtml(e) + '\n<script>\n' + renderelements.rendervariablehtml(e) + '\n</script>'
 
 def rendervars(f):
-    with open(os.path.join('src', f)) as f:
-        e = json.load(f)
+    e = load(f)
     if isinstance(e, list):
         return renderelements.rendervariablesjs(e)
     return renderelements.rendervariablejs(e)
@@ -179,9 +185,7 @@ def rendertrees(trees, env):
     return out
 
 def transform(f1, f2):
-    with open(os.path.join('src', f1)) as f1:
-        with open(os.path.join('src', f2)) as f2:
-            return transformer.transform(json.load(f1), json.load(f2))
+    return transformer.transform(sload(f1), sload(f2))
 
 def readfile(file):
     # surrogateescape so i don't run into utf 8 encoding errors
