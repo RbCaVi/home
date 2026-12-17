@@ -1,0 +1,27 @@
+{
+	kind: "foreach",
+	key: [],
+	inner: {
+		kind: "condition",
+		cases: [
+			["isinstance(data, str)", {kind: "format", expr: "data", format: "links"}]
+		],
+		default: [
+			"<a href = \"",
+			{kind: "format", expr: "data['link']"},
+			"\">",
+			{kind: "format", expr: "data['title']"},
+			"</a>",
+			{
+				kind: "condition",
+				cases: [
+					["'content' in data", [
+						" - ",
+						{kind: "format", expr: "data['content']", format: "links"},
+					]]
+				]
+			},
+			"<br>"
+		]
+	}
+}

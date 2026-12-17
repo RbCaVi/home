@@ -1,0 +1,132 @@
+[
+	"<h2>misc</h2>",
+	{
+		link: "https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters",
+		title: "you should put links on your web site too",
+		content: "it's called the web for a reason (i don't know what i want to put here though........)"
+	},
+	{
+		link: "https://tannerj07.github.io/PixeLife/",
+		title: "PixeLife",
+		content: "falling sand game"
+	},
+	{
+		link: "https://1ue999.github.io/site/",
+		title: "are you really human?"
+	},
+	{
+		link: "https://discord.gg/3AevFCRsMn",
+		title: "scoop games",
+		content: "go bother this guy (he made games)"
+	},
+	{
+		link: "https://www.fractalthorns.com/",
+		title: "fractal thorns",
+		content: "story and art - it's like pathfinder (orson scott card) in that it has normal \"people\" and sufficiently advanced (\"magic\") technology"
+	},
+	{
+		link: "https://discord.com/invite/Y28RwnHZzx",
+		title: "zooliminology",
+		content: """
+		funny creatures like <img alt = "longlegs" src = "https://cdn.discordapp.com/emojis/1237512669968207923.webp?size=96&animated=true" style = "vertical-align: middle;" width = 30px> 
+		and <img alt = "golbo" src = "https://cdn.discordapp.com/emojis/1236839065069031484.webp?size=96" style = "vertical-align: middle;" width = 30px>
+		"""
+	},
+	"<h2>engineer gaming</h2>",
+	{
+		link: "https://redinator2000.itch.io/roody2d",
+		title: "roody 2d",
+		content: "it's really fun (and you can \"hack\" the demo to get almost everything)"
+	},
+	{
+		link: "https://factorio.com/",
+		title: "factorio",
+		content: "it's also really fun (and you can \"hack\" the demo to get almost everything)"
+	},
+	{
+		link: "https://hardchip.io/",
+		title: "hard chip",
+		content: "interesting game - you build complex circuits from just nmos and pmos transistors - i haven't played it much though due to... [computer issues](computer)"
+	},
+	{
+		link: "https://nandgame.com/",
+		title: "nandgame",
+		content: "also about building complex circuits, but more complete - the end goal is a working computer with a basic assembly language"
+	},
+	{
+		link: "https://anuke.itch.io/mindustry",
+		title: "lminduxtry",
+		content: "you kind of build factories and stuff"
+	},
+	{
+		link: "https://adam.math.hhu.de/",
+		title: "lean games",
+		content: "proving"
+	},
+	{
+		link: "https://corru.observer",
+		title: "alien looker",
+		content: "mind spike - look at aliens with a brain interface"
+	},
+	"<h2>programs that i worked on / contributed to</h2>",
+	"these are all on [my github](https://github.com/RbCaVi)",
+	"<h3>web site s</h3>",
+	{
+		link: "/",
+		title: "THIS 'WEB SITE'!",
+		content: "check out the [source code](https://github.com/RbCaVi/home) for the page! - i accept pull requests"
+	},
+	{
+		link: "https://rbcavi.github.io/FRCCards",
+		title: "FRC::Cards",
+		content: "i was involved in FRC for one season and i saw someone made cards, so i made a generator. (it was hard to make because i drew everything with primitives) it doesn't work for everyone for some reason. [source](https://github.com/RbCaVi/FRCCards)"
+	},
+	{
+		link: "https://rbcavi.github.io/factorio-viewer/viewer",
+		title: "Factorio Viewer",
+		content: "it has the icons and data for every item and recipe in a few modpacks. [source](https://github.com/RbCaVi/factorio-viewer)"
+	},
+	{
+		link: "https://rbcavi.github.io/space_bending",
+		title: "space bending",
+		content: "visualization of portal space topology. [source](https://github.com/RbCaVi/space_bending/tree/monoportal) (also it's from [optozorax](https://github.com/optozorax) (check out his videos))"
+	},
+	"<h3>programming language(s)</h3>",
+	{
+		link: "https://github.com/RbCaVi/CX",
+		title: "cx",
+		content: "programming language (\"\"'unfinished''\"' (not even started)) - i have so many ideas"
+	},
+	{
+		link: "https://github.com/RbCaVi/parserlang",
+		title: "parserlang",
+		content: "other programming language - for \"writing a parser\" for cx - bit more info [here](parserlang)"
+	},
+	"<h3>roody 2d</h3>",
+	{
+		link: "https://github.com/RbCaVi/roody-graphics",
+		title: "roody-graphics",
+		content: "various tools for the hit game [roody:2d](https://redinator2000.itch.io/roody2d) by [redinator2000](https://redinator2000.itch.io) - save reader / writer, very basic \"gui\" save editor, roody:2d block renderer"
+	},
+	{
+		link: "https://github.com/RbCaVi/SLTKR2D",
+		title: "sltkr2d",
+		content: "not actually my project (actually [Sear-0887's](https://github.com/Sear-0887)) - but i contributed some code and bugfixes"
+	},
+	"<h3>opengl</h3>",
+	{
+		link: "https://github.com/RbCaVi/3dSDL",
+		title: "3dSDL",
+		content: "my first opengl project"
+	},
+	{
+		link: "https://github.com/RbCaVi/vroom",
+		title: "vroom",
+		content: "graphics engine - collaboration with [Androsis](https://androsis.carrd.co/)"
+	},
+	{
+		link: "https://github.com/RbCaVi/raypath",
+		title: "raypath",
+		content: "path tracing + ray marching in opengl - based on vroom - screenshots [here](raypath)"
+	},
+]
