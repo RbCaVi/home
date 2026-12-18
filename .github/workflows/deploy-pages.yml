@@ -29,6 +29,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Install necessary packages
+        run: pip install -r requirements.txt
       - name: Generate files
         run: python -m server.renderstatic
       - name: Show files
