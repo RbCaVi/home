@@ -2,7 +2,6 @@ import os
 import sys
 import json
 import pathlib
-import son
 
 def delmodule(mod):
     if mod in sys.modules:
@@ -10,42 +9,47 @@ def delmodule(mod):
 
 delmodule('renderelements')
 delmodule('transformer')
+delmodule('son')
 
 import renderelements
 import transformer
+import son
 
 print("reloaded")
 
 base = "rbcavi.github.io/home"
 
-def load(f):
-    with open(os.path.join('src', f)) as f:
+def openfile(file):
+    return open(os.path.join('src', file), encoding = 'utf-8', errors = 'surrogateescape')
+
+def jload(file):
+    with openfile(file) as f:
         return json.load(f)
 
-def sload(f):
-    with open(os.path.join('src', f)) as f:
+def sload(file):
+    with openfile(file) as f:
         return son.load(f)
 
 def renderjs(f):
-    e = load(f)
+    e = jload(f)
     if isinstance(e, list):
         return renderelements.renderelementsjs(e)
     return renderelements.renderelementjs(e)
 
 def renderhtml(f):
-    e = load(f)
+    e = jload(f)
     if isinstance(e, list):
         return renderelements.renderelementshtml(e) + '\n<script>\n' + renderelements.rendervariableshtml(e) + '\n</script>'
     return renderelements.renderelementhtml(e) + '\n<script>\n' + renderelements.rendervariablehtml(e) + '\n</script>'
 
 def rendervars(f):
-    e = load(f)
+    e = jload(f)
     if isinstance(e, list):
         return renderelements.rendervariablesjs(e)
     return renderelements.rendervariablejs(e)
 
 def include(f):
-    with open(os.path.join('src', f)) as f:
+    with openfile(f) as f:
         return f.read()
 
 def escape(s):
@@ -191,7 +195,7 @@ def transform(f1, f2):
 def readfile(file):
     # surrogateescape so i don't run into utf 8 encoding errors
     # (copypastes.html is the only reason for this (i think))
-    with open(file, encoding = 'utf-8', errors = 'surrogateescape') as f:
+    with openfile(file) as f:
         return f.read()
 
 def parsefile(file):
@@ -204,7 +208,7 @@ def rendertemplates(templates):
     return env['main'][0]
 
 def generatesimple(path):
-    return rendertemplates([parsefile(os.path.join('src', path)), parsefile('src/template.html')])
+    return rendertemplates([parsefile(path), parsefile('template.html')])
 
 def generatekeypad(path):
     keys = path[:-5].split('/')[1:] # assume the path is "keypad/<key>/...<key>.html"
@@ -215,16 +219,16 @@ def generatekeypad(path):
                 "currentkeys": keys,
                 "keys": [*'123456789'],
             },
-            parsefile('src/keypad.html'),
-            parsefile('src/template.html'),
+            parsefile('keypad.html'),
+            parsefile('template.html'),
         ]
     else:
         success = ''.join(keys) in ['1111', '1234', '9999', '4321', '8324']
-        templates = [{"current": [f"code: {''.join(keys)}"]}, parsefile('src/keysuccess.html' if success else 'src/keyfail.html'), parsefile('src/template.html')]
+        templates = [{"current": [f"code: {''.join(keys)}"]}, parsefile('keysuccess.html' if success else 'keyfail.html'), parsefile('template.html')]
     return rendertemplates(templates)
 
 def generatechangelog(path):
-    return rendertemplates([parsefile('src/changelogdata.html'), parsefile('src/changelog.html'), parsefile('src/template.html')])
+    return rendertemplates([parsefile('changelog.html'), parsefile('template.html')])
 
 def ftreetosection(ftree, path):
     ds = ftree[0]
@@ -269,7 +273,7 @@ def renderpagestree():
     return rendertrees([ftreetosection(ftree, '/')], {})
 
 def generatetest(path):
-    return rendertemplates([{'pages': [renderpagestree()]}, parsefile('src/test.html'), parsefile('src/template.html')])
+    return rendertemplates([{'pages': [renderpagestree()]}, parsefile('test.html'), parsefile('template.html')])
 
 redirects = {
     'pl_exec_run.html': 'parserlang/online.html',
@@ -277,7 +281,7 @@ redirects = {
 }
 
 def generateredirect(path):
-    return rendertemplates([{'to': [redirects[path]]}, parsefile('src/redirect.html'), parsefile('src/template.html')])
+    return rendertemplates([{'to': [redirects[path]]}, parsefile('redirect.html'), parsefile('template.html')])
 
 def generatedfiles():
     files = [
@@ -346,14 +350,14 @@ blogposts = [
 def generatebloghome(path):
     return rendertemplates([{
         "post": blogposts,
-    }, parsefile(os.path.join('src', path)), parsefile('src/template.html')])
+    }, parsefile(path), parsefile('template.html')])
 
 def generateblog(path):
-    return rendertemplates([parsefile(os.path.join('src', path)), parsefile('src/blog/template.html'), parsefile('src/template.html')])
+    return rendertemplates([parsefile(path), parsefile('blog/template.html'), parsefile('template.html')])
 
 def getgenerator(path):
     if path == "secrets.json":
-        return generatesecrets("src/plainsecrets.json")
+        return generatesecrets("plainsecrets.json")
     if path == "blog.html":
         return generatebloghome
     if path.startswith("blog/"):
