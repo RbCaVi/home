@@ -1,11 +1,14 @@
 import os
 import sys
 import shutil
+import send2trash
 
 sys.path = ['server'] + sys.path # so you can run it inside or outside this directory
 
 import generators
 
+if os.path.exists('generated'):
+    send2trash.send2trash('generated')
 shutil.copytree('static', 'generated')
 
 for path in generators.generatedfiles():
