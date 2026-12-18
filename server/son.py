@@ -64,13 +64,14 @@ son_grammar = r"""
     STR_CHAR_SINGLE_1 : STR_CHAR_ANY | /\"/
     STR_CHAR_SINGLE_2 : STR_CHAR_ANY | /\'/
 
-    STR_CHAR_TRIPLE_1 : STR_CHAR_SINGLE_1 | /\'|\'\'|\n/
-    STR_CHAR_TRIPLE_2 : STR_CHAR_SINGLE_2 | /\"|\"\"|\n/
+    // for some reason, /|\"|\""/ is not concatenated properly and ands up alternating the previous expression with the rest of the alternatives
+    STR_CHAR_TRIPLE_1 : (STR_CHAR_SINGLE_1 | "\n") ( | "\'" | "\'\'")
+    STR_CHAR_TRIPLE_2 : (STR_CHAR_SINGLE_2 | "\n") ( | "\"" | "\"\"")
 
     SINGLE_STRING_1 : "'" STR_CHAR_SINGLE_1* "'"
     SINGLE_STRING_2 : "\"" STR_CHAR_SINGLE_2* "\""
-    TRIPLE_STRING_1 : "'''" WS_INLINE? "\n" STR_CHAR_TRIPLE_1* "\n" WS_INLINE? "'''"
-    TRIPLE_STRING_2 : "\"\"\"" WS_INLINE? "\n" STR_CHAR_TRIPLE_2* "\n" WS_INLINE? "\"\"\""
+    TRIPLE_STRING_1 : "'''" WS_INLINE? "\n" ( | "\'" | "\'\'") STR_CHAR_TRIPLE_1* "\n" WS_INLINE? "'''"
+    TRIPLE_STRING_2 : "\"\"\"" WS_INLINE? "\n" ( | "\"" | "\"\"") STR_CHAR_TRIPLE_2* "\n" WS_INLINE? "\"\"\""
 
     %import common.SIGNED_NUMBER
     %import common.CNAME
@@ -84,6 +85,7 @@ son_grammar = r"""
 class TreeToJson(Transformer):
     @v_args(inline=True)
     def string(self, s):
+        print(s.type)
         if s.startswith("'''") or s.startswith('"""'):
             s = s[3:-3]
             lines = s.split('\n')[1:-1]
@@ -94,10 +96,17 @@ class TreeToJson(Transformer):
         def unescape(m):
             s = m[0]
             print(s, m)
-            if s in ['\\\\', '\\\'', '\\\"', '\\n', '\\t', '\\ ']:
-                return s[1]
-            if s == '\\\n':
-                return ''
+            escapes = {
+                '\\\\': '\\',
+                '\\\'': '\'',
+                '\\\"': '\"',
+                '\\n': '\n',
+                '\\t': '\t',
+                '\\ ': ' ',
+                '\\\n': '\n',
+            }
+            if s in escapes:
+                return escapes[s]
             if s[1].lower() == 'x':
                 return int(s[2:], 16)
         s = re.sub('\\\\\\\\|\\\\\\\'|\\\\\\\"|\\\\n|\\\\t|\\\\\\n|\\\\ |\\\\[xX][0-9a-fA-F]{2}', unescape, s)
@@ -147,6 +156,8 @@ def test():
     j = parse(test_son)
     print(j)
 
+# print the regexes for each terminal
+#for t in son_parser.terminals: print(t.name, repr(t.pattern.to_regexp()))
 
 if __name__ == '__main__':
     test()
