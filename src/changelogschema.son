@@ -1,0 +1,11 @@
+{
+	kind: "foreach",
+	key: [],
+	inner: [
+		"<div>\n<h2>",
+		{kind: "format", expr: "data['date']"},
+		"</h2>\n",
+		{kind: "format", expr: "data['content']"},
+		"\n</div>\n"
+	]
+}

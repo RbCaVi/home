@@ -8,10 +8,5 @@ CHANGELOG SINCE 11/18/2024 AD
 
 ###content###
 <p>for possibly more up to date info, look at the <a href = "https://github.com/RbCaVi/home/commits">github commit history</a> (may - but probably won't - contain "spoilers")</p>
-###foreach#changedate#changedesc###
-<div>
-  <h2>###changedate###</h2>
-  ###changedesc###
-</div>
-###/foreach###
+###call#transform("changelogdata.son", "changelogschema.son")###
 ###/content###

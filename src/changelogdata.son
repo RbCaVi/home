@@ -1,0 +1,430 @@
+[
+	{
+		date: "may 27 2025 (5/27/2025 AD)",
+		content: """
+			<span class = "red">RED</span><span class = "grey">:</span> description (unslashed less than three)
+		"""
+	},
+	{
+		date: "jul 30 2025 (7/30/2025 AD)",
+		content: """
+			fix the buttons on <a href = "desktop">desktop</a><br>
+			also status update <3
+		"""
+	},
+	{
+		date: "may 27 2025 (5/27/2025 AD)",
+		content: """
+			<span class = "red">RED</span><span class = "grey">/</span><span class = "green">GREEN</span><span class = "grey">:</span> real list of all pages in the <a href = "test">test page</a>
+		"""
+	},
+	{
+		date: "may 26 2025 (5/26/2025 AD)",
+		content: """
+			code trifurcation:
+			<span class = "white">WHITE</span>
+			<span class = "grey">↦</span>
+			<span class = "red">RED</span>
+			<span class = "grey">+</span>
+			<span class = "green">GREEN</span>
+			<span class = "grey">+</span>
+			<span class = "blue">BLUE</span>
+			<br>
+			<span class = "blue">BLUE</span> is the static part (css and scripts),<br>
+			<span class = "red">RED</span> is the generated part (the html pages),<br>
+			and <span class = "green">GREEN</span> is the template system and server for local development<br>
+			i also changed the <span class = "blue">asset locations</span> for parserlang<br>
+			you would never know unless you <span class = "orange">inspected the source code</span>
+		"""
+	},
+	{
+		date: "may 25 2025 (5/25/2025 AD)",
+		content: """
+			a week of months left approaching zero<br>
+			rearranged <a href = "parserlang">parserlang</a> (the urls changed but i added redirects :)<br>
+			also added <a href = "computer">computer</a> page (it's about how programs don't work on my computer):
+		"""
+	},
+	{
+		date: "may 1 2025 (5/1/2025 AD)",
+		content: """
+			i made the formulas look more formula like in <a href = "blog/blog2">killing a mosquito with a sledgehammer</a>
+		"""
+	},
+	{
+		date: "apr 30 2025 (4/30/2025 AD)",
+		content: """
+			statusi update (the finals!!!! (they're past))<br>
+			also another "blog" "post"<br>
+			you should try adding "quotes" to a word in a sentence<br>
+			watch:<br>
+			so, is this baby yours?<br>
+			so, is "this" baby yours?<br>
+			so, is this baby "yours"?<br>
+			so, is this "baby" yours?<br>
+			see how much funnier that makes it? huh? hmm? hmmmmmmm?
+		"""
+	},
+	{
+		date: "apr 29 2025 (4/29/2025 AD)",
+		content: """
+			added a redirect system for moved pages like <a href = "pl_exec_run">old plc</a><br>
+			also a <a href = "blog">blog</a> thing
+		"""
+	},
+	{
+		date: "apr 28 2025 (4/28/2025 AD)",
+		content: """
+			more fixes to chat and desktop (i hope they fixed things (and didn't break anything))
+		"""
+	},
+	{
+		date: "apr 26 2025 (4/26/2025 AD)",
+		content: """
+			changes to <a href = "chat">chat</a> and <a href = "desktop">desktop::chat</a>!!!<br>
+			they now look (hopefully) the same<br>
+			what this means for you: working password reset button in desktop::chat, go to another chat button in chat
+		"""
+	},
+	{
+		date: "apr 25 2025 (4/25/2025 AD)",
+		content: """
+			christmas! just a week away! christmas is in a week!<br>
+			more fixes at <a href = "plc">plc</a> i guess (all the random programs i made are there now)<br>
+			also a "tutorial"<br>
+			added some more operators to plc (read more about it on <a href = "https://github.com/RbCaVi/parserlang/commits">github</a>)<br>
+			added a <a href = "test">js test page</a> (for testing the various scripts)<br>
+			and 2 more scripts<br>
+			restructured the scripts too
+		"""
+	},
+	{
+		date: "mar 31 2025 (3/31/2025 AD)",
+		content: """
+			fixes at <a href = "plc">plc</a><br>
+			also one final "example" program has been added
+		"""
+	},
+	{
+		date: "mar 30 2025 (3/30/2025 AD)",
+		content: """
+			added a "tutorial" to <a href = "plc">plc</a>
+		"""
+	},
+	{
+		date: "mar 25 2025 (send help) (3/25/2025 AD)",
+		content: """
+			nine months left<br>
+			move a bunch of files around (you would never know)<br>
+			minor changes to <a href = "plc">plc</a> (while parsing, rerun after abort)<br>
+			fix the 404 page not having styles if it's in a subdirectory
+		"""
+	},
+	{
+		date: "mar 23 2025 (3/23/2025 AD)",
+		content: """
+			added a parserlang reference at the bottom of <a href = "parserlang">the parserlang page</a><br>
+			also added a help command to <a href = "desktop">the desktop thing</a>
+		"""
+	},
+	{
+		date: "mar 22 2025 (3/22/2025 AD)",
+		content: """
+			i moved <a href = "plc">it</a><br>
+			also it has more functions
+		"""
+	},
+	{
+		date: "mar 19 2025 (3/19/2025 AD)",
+		content: """
+			check out <a href = "plc">this online parserlang compiler</a>
+		"""
+	},
+	{
+		date: "mar 16 2025 2: e (3/16/2025 AD)",
+		content: """
+			use generated files to make a <a href = "keypad">keypad</a>
+		"""
+	},
+	{
+		date: "mar 16 2025 (3/16/2025 AD)",
+		content: """
+			wiggly text in dialogue.html (i need to name these things better)
+		"""
+	},
+	{
+		date: "mar 9 2025 (3/9/2025 AD)",
+		content: """
+			"backend" change (it can generate (static) files now)<br>
+			also fix how the guestbook looks
+		"""
+	},
+	{
+		date: "mar 7 2025 (3/7/2025 AD)",
+		content: """
+			added a 404 page (suggested by 1ue999)
+		"""
+	},
+	{
+		date: "feb 26 2025 (2/26/2025 AD)",
+		content: """
+			added raypath.html (index -> links -> raypath) (it has a bunch of screenshots)<br>
+			also i moved some links around
+		"""
+	},
+	{
+		date: "feb 25 2025 (2/25/2025 AD)",
+		content: """
+			christmas! just ten months away!<br>
+			formatting on the "guest book" (i moved the refresh button)
+		"""
+	},
+	{
+		date: "feb 23 2025 (2/23/2025 AD)",
+		content: """
+			add another command to console in window.html (now has eval [code], echo [thing], addCommand [name] [code])<br>
+			"guest book" (you can leave a message at the tome)
+		"""
+	},
+	{
+		date: "feb 21 2025 (2/21/2025 AD)",
+		content: """
+			rearranged the links onto another page<br>
+			add a console thing to window.html
+		"""
+	},
+	{
+		date: "feb 2 2025 (2/2/2025 AD)",
+		content: """
+			added a few links
+		"""
+	},
+	{
+		date: "feb 1 2025 (2/1/2025 AD)",
+		content: """
+			added password stealer to window.html
+		"""
+	},
+	{
+		date: "jan 30 2025 (1/30/2025 AD)",
+		content: """
+			chat box now clears when you send a message<br>
+			you can press enter to send a message too
+		"""
+	},
+	{
+		date: "jan 28 2025 (1/28/2025 AD)",
+		content: """
+			very minor status update (semester 2/8?)
+			add a list of collected things to index.html
+			chat now only lets you send messages if you're "logged in"
+			extra collectible button in chat
+		"""
+	},
+	{
+		date: "jan 26 2025 (1/26/2025 AD)",
+		content: """
+			these are just going to be the dates i made the changelogs<br>
+			added mindustry - changed natural number game to lean games - status (just remembered that college started back up)
+		"""
+	},
+	{
+		date: "jan 10 2025 (1/10/2025 AD) (also a single commit on jan 7)",
+		content: """
+			added a clicky button to one of the windows<br>
+			also a bit of refactoring but who cares about that
+		"""
+	},
+	{
+		date: "jan 6 2025 after after (1/6/2025 AD)",
+		content: """
+			also the "wind"ows come to the front when you click them
+		"""
+	},
+	{
+		date: "jan 6 2025 after (1/6/2025 AD)",
+		content: """
+			minor changes to the "windows" thing<br>
+			and the close button works now!
+		"""
+	},
+	{
+		date: "jan 6 2025 (1/6/2025 AD)",
+		content: """
+			window content<br>
+			also fix webgl.html for offline development
+		"""
+	},
+	{
+		date: "jan 5 2025 yet agailn (1/5/2025 AD)",
+		content: """
+			add "window" resizing and non buttons
+		"""
+	},
+	{
+		date: "jan 5 2025 later (1/5/2025 AD)",
+		content: """
+			draggy squares!
+		"""
+	},
+	{
+		date: "dec 26 2024 (12/26/2024 AD)",
+		content: """
+			minor refactoring in "the" game
+		"""
+	},
+	{
+		date: "jan 5 2025 (1/5/2025 AD)",
+		content: """
+			googlehead (i use search enginges)
+		"""
+	},
+	{
+		date: "jan 4 2025!!!!! (1/4/2025 AD)",
+		content: """
+			FIRST COMMIT OF THE YEAR!<br>
+			added crusty ahh click to skip to dialogue.html<br>
+			(crusty ahh doesn't mean anything)
+		"""
+	},
+	{
+		date: "dec 26 2024 (12/26/2024 AD)",
+		content: """
+			crismas!!!!<br>
+			added mouseover bluening to t h e &nbsp; g a m e<br>
+			bit of this change was done on christmas day
+		"""
+	},
+	{
+		date: "dec 18 2024 but leit at neijt (12/18/2024 AD)",
+		content: """
+			add the below changelog entry<br>
+			add a license and readme just in case<br>
+			update status and my programs
+		"""
+	},
+	{
+		date: "dec 18 2024 (12/18/2024 AD) - 1ue999",
+		content: """
+			add gravity and drag parameters
+		"""
+	},
+	{
+		date: "dec 18 2024 (12/18/2024 AD)",
+		content: """
+			ceilings and texture map
+		"""
+	},
+	{
+		date: "dec 17 2024 but even later (12/17/2024 AD)",
+		content: """
+			add ed wall s ( wow ! )
+		"""
+	},
+	{
+		date: "dec 17 2024 but slightly later (12/17/2024 AD)",
+		content: """
+			small changes to the "game"
+		"""
+	},
+	{
+		date: "dec 17 2024 (12/17/2024 AD)",
+		content: """
+			floor (now it's starting to look like a proper game)<br>
+			added 2 game links to index.html<br>
+			also fixed some changelog dates
+		"""
+	},
+	{
+		date: "dec 16 2024 (12/16/2024 AD)",
+		content: """
+			now there are two shapes (cube / cylinder)<br>
+			also reverted the hash function so old logins work now
+		"""
+	},
+	{
+		date: "dec 15 2024 (12/15/2024 AD)",
+		content: """
+			obj loader
+		"""
+	},
+	{
+		date: "dec 14 2024 (12/14/2024 AD)",
+		content: """
+			changed the texture to "my" symbol<br>
+			changed the date at the top of the changelog (it should be the first date, not the most recent)
+		"""
+	},
+	{
+		date: "dec 13 2024 again (12/13/2024 AD)",
+		content: """
+			also updated the status
+		"""
+	},
+	{
+		date: "dec 13 2024 (12/13/2024 AD)",
+		content: """
+			i did a thing in webgl.html - now it's a cube!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+		"""
+	},
+	{
+		date: "dec 12 2024 (12/12/2024 AD)",
+		content: """
+			i added webgl.html (it draws a square)<br>
+			also moved the in site links up a bit (above the outgoing links)<br>
+			and reformatted index.html
+		"""
+	},
+	{
+		date: "dec 10 2024 again (12/10/2024 AD)",
+		content: """
+			minor changelog date fix<br>
+			cheese colored links
+		"""
+	},
+	{
+		date: "nov 27 2024 (11/27/2024 AD) but after in the commit history",
+		content: """
+			add a bunch of copypasta things
+		"""
+	},
+	{
+		date: "also dec 10 2024 (12/10/2024 AD)",
+		content: """
+			status - hard chip - parserlang "essay" - link to my fork of sltkr2d
+		"""
+	},
+	{
+		date: "dec 10 2024 (12/10/2024 AD)",
+		content: """
+			added vroom and raypath to the programs section on the main page
+		"""
+	},
+	{
+		date: "nov 26 2024 (11/26/2024 AD)",
+		content: """
+			few small changes to the dialogue thing (dialogue and images)
+		"""
+	},
+	{
+		date: "nov 25 2024 (11/25/2024 AD)",
+		content: """
+			i made a "dialogue" thing (visual novel engine?)
+			also a status on the front page
+		"""
+	},
+	{
+		date: "nov 18 2024 (11/18/2024 AD) but later",
+		content: """
+			back home buttons<br>
+			moved the factorio text wall to its own page<br>
+			links section on main page
+		"""
+	},
+	{
+		date: "nov 18 2024 (11/18/2024 AD)",
+		content: """
+			i added the changelog and another thing in the collectible section on the main page
+		"""
+	},
+]
