@@ -294,6 +294,7 @@ def generatedfiles():
         'generated.html',
         'raypath.html',
         'links.html',
+        'fictionlinks.html',
         'factorio.html',
         'copypastes.html',
         'webgl.html',

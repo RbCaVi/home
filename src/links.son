@@ -1,36 +1,36 @@
 [
 	"<h2>misc</h2>",
 	{
+		link: "fictionlinks",
+		title: "fictitious writings",
+		content: "hi i found some comics and text fictions that i liked / hop on reading"
+	},
+	{
+		link: "https://discord.com/invite/Y28RwnHZzx",
+		title: "zooliminology (discord server)",
+		content: """
+		funny creatures like <img alt = "longlegs" src = "https://cdn.discordapp.com/emojis/1237512669968207923.webp?size=96&animated=true" style = "vertical-align: middle;" width = 30px> 
+		and <img alt = "golbo" src = "https://cdn.discordapp.com/emojis/1236839065069031484.webp?size=96" style = "vertical-align: middle;" width = 30px>
+		"""
+	},
+	{
 		link: "https://thoughts.melonking.net/thoughts/every-site-needs-a-links-page-why-linking-matters",
 		title: "you should put links on your web site too",
 		content: "it's called the web for a reason (i don't know what i want to put here though........)"
 	},
 	{
-		link: "https://tannerj07.github.io/PixeLife/",
+		link: "https://tannerj07.github.io/PixeLife",
 		title: "PixeLife",
 		content: "falling sand game"
 	},
 	{
-		link: "https://1ue999.github.io/site/",
+		link: "https://1ue999.github.io/site",
 		title: "are you really human?"
 	},
 	{
 		link: "https://discord.gg/3AevFCRsMn",
 		title: "scoop games",
 		content: "go bother this guy (he made games)"
-	},
-	{
-		link: "https://www.fractalthorns.com/",
-		title: "fractal thorns",
-		content: "story and art - it's like pathfinder (orson scott card) in that it has normal \"people\" and sufficiently advanced (\"magic\") technology"
-	},
-	{
-		link: "https://discord.com/invite/Y28RwnHZzx",
-		title: "zooliminology",
-		content: """
-		funny creatures like <img alt = "longlegs" src = "https://cdn.discordapp.com/emojis/1237512669968207923.webp?size=96&animated=true" style = "vertical-align: middle;" width = 30px> 
-		and <img alt = "golbo" src = "https://cdn.discordapp.com/emojis/1236839065069031484.webp?size=96" style = "vertical-align: middle;" width = 30px>
-		"""
 	},
 	"<h2>engineer gaming</h2>",
 	{
@@ -39,17 +39,17 @@
 		content: "it's really fun (and you can \"hack\" the demo to get almost everything)"
 	},
 	{
-		link: "https://factorio.com/",
+		link: "https://factorio.com",
 		title: "factorio",
 		content: "it's also really fun (and you can \"hack\" the demo to get almost everything)"
 	},
 	{
-		link: "https://hardchip.io/",
+		link: "https://hardchip.io",
 		title: "hard chip",
 		content: "interesting game - you build complex circuits from just nmos and pmos transistors - i haven't played it much though due to... [computer issues](computer)"
 	},
 	{
-		link: "https://nandgame.com/",
+		link: "https://nandgame.com",
 		title: "nandgame",
 		content: "also about building complex circuits, but more complete - the end goal is a working computer with a basic assembly language"
 	},
@@ -59,17 +59,73 @@
 		content: "you kind of build factories and stuff"
 	},
 	{
-		link: "https://adam.math.hhu.de/",
+		link: "https://adam.math.hhu.de",
 		title: "lean games",
 		content: "proving"
 	},
 	{
 		link: "https://corru.observer",
-		title: "alien looker",
-		content: "mind spike - look at aliens with a brain interface"
+		title: "corru observer",
+		content: "explore an alien's memories but some of them say hi"
 	},
-	"<h2>programs that i worked on / contributed to</h2>",
-	"these are all on [my github](https://github.com/RbCaVi)",
+	{
+		link: "https://logic-arrows.io",
+		title: "logic arrows",
+		content: "idk they have arrows and logic there build a turing machine or something / cellular automaton"
+	},
+	{
+		link: "https://store.steampowered.com/app/4183270/StellarDrive",
+		title: "stellar drive",
+		content: "little rocket / go mine an asteroid / die of oxygen starvation / oh also there's a bunch of logic components you can use"
+	},
+	{
+		link: "https://resonite.com",
+		title: "resonite",
+		content: "social vr like vrchat but all behaviors are coded ingame with code nodes"
+	},
+	{
+		link: "https://store.steampowered.com/app/2180700/ABIDOS",
+		title: "abi dos",
+		content: "idk just play it"
+	},
+	"<h3>non engineer gaming</h3>",
+	{
+		link: "https://www.celestegame.com",
+		title: "celeste",
+		content: "madeline more like madeline madeline"
+	},
+	{
+		link: "https://rhythmdr.com",
+		title: "rhythm doctor",
+		content: "when the rhythm is doctor / just hit on the seventh beat bro"
+	},
+	{
+		link: "https://store.steampowered.com/app/4576490/Casualties_Unknown",
+		title: "casualties unknown",
+		content: "jump in a hole and die horribly (it's really fun !!) <span style = \"color: #00000000;\">(TW: uhh self harm depression drugs death maybe some other stuff you'll see this when you start playing tbh)</span>"
+	},
+	{
+		link: "https://store.steampowered.com/app/4576490/Casualties_Unknown",
+		title: "casualties unknown",
+		content: "jump in a hole and die horribly (it's really fun !!) <span style = \"color: #00000000;\">(TW: uhh self harm depression drugs death maybe some other stuff you'll see this when you start playing tbh)</span>"
+	},
+	{
+		link: "https://team-wildfire.itch.io/into-the-darkness",
+		title: "into the darkness",
+		content: "fall in a hole i guess idk i didn't beat it"
+	},
+	{
+		link: "https://mmatt-ugh.itch.io/o-well",
+		title: "o-well",
+		content: "short game / platformer powerups climbout of a hole / the creator has a bunch of [little games](https://mmatt-ugh.itch.io/)"
+	},
+	{
+		link: "https://carameltheprotogen.itch.io/beat-a-avali-for-absolutely-no-reason",
+		title: "bird",
+		content: "funny for like 2 seconds tbh"
+	},
+	"<h2>programs that i made / contributed to</h2>",
+	"these are all on my [github](https://github.com/RbCaVi) btw",
 	"<h3>web site s</h3>",
 	{
 		link: "/",
@@ -89,7 +145,7 @@
 	{
 		link: "https://rbcavi.github.io/space_bending",
 		title: "space bending",
-		content: "visualization of portal space topology. [source](https://github.com/RbCaVi/space_bending/tree/monoportal) (also it's from [optozorax](https://github.com/optozorax) (check out his videos))"
+		content: "visualization of portal space topology. [source](https://github.com/RbCaVi/space_bending/tree/monoportal) (also it's from [optozorax](https://github.com/optozorax) (check out his [videos](https://www.youtube.com/@optozorax_en)))"
 	},
 	"<h3>programming language(s)</h3>",
 	{
@@ -100,7 +156,7 @@
 	{
 		link: "https://github.com/RbCaVi/parserlang",
 		title: "parserlang",
-		content: "other programming language - for \"writing a parser\" for cx - bit more info [here](parserlang)"
+		content: "other programming language - for \"writing a parser\" for cx - i have a [whole page](parserlang) dedicated to it here"
 	},
 	"<h3>roody 2d</h3>",
 	{
@@ -111,7 +167,7 @@
 	{
 		link: "https://github.com/RbCaVi/SLTKR2D",
 		title: "sltkr2d",
-		content: "not actually my project (actually [Sear-0887's](https://github.com/Sear-0887)) - but i contributed some code and bugfixes"
+		content: "not originally my project (actually [Sear-0887's](https://github.com/Sear-0887/SLTKR2D)) - but i contributed some code and bugfixes / it's a discord bot that can display recipes from roody:2d and render images of block structures / it also has a few \"fun\" commands"
 	},
 	"<h3>opengl</h3>",
 	{
@@ -122,11 +178,80 @@
 	{
 		link: "https://github.com/RbCaVi/vroom",
 		title: "vroom",
-		content: "graphics engine - collaboration with [Androsis](https://androsis.carrd.co/)"
+		content: "graphics engine - collaboration with [Androsis](https://androsis.carrd.co)"
 	},
 	{
 		link: "https://github.com/RbCaVi/raypath",
 		title: "raypath",
 		content: "path tracing + ray marching in opengl - based on vroom - screenshots [here](raypath)"
+	},
+	"<h3>other stuff</h3>",
+	{
+		link: "https://github.com/RbCaVi/potents",
+		title: "random stuff i coded",
+		content: "there's a bunch of stuff here / check the readmes there for info"
+	},
+	{
+		link: "https://github.com/RbCaVi/reso-stuff",
+		title: "external resonite tool s",
+		content: "i made some file format reader/writer s for the [resonite](https://resonite.com) mesh and object formats (reverse engineered with a decompiler), a .resonitepackage viewer, and an object and (unfinished) protoflux generator"
+	},
+	{
+		link: "https://github.com/RbCaVi/avalitranslation",
+		title: "avali translator",
+		content: "a program to translate english into avali scratch and convert numbers to avali base 12 / not originally my project ([original by renauli snow](https://github.com/Ralsdoge/avalitranslation)) / i fixed the number conversion and then refactored the rest of the program and implemented some missing functionality"
+	},
+	"<h2>peoples i found interesting</h2>",
+	{
+		link: "https://qntm.org",
+		title: "qntm",
+		content: "some stories / some code"
+	},
+	{
+		link: "https://https://sifter.org/~simon",
+		title: "simon the sifter",
+		content: "he did some interesting code / also philosophy/wisdom things i guess"
+	},
+	{
+		link: "https://kinuthedragon.github.io",
+		title: "kinuthedragon",
+		content: "some stuff (includes [minesweeper](https://kinuthedragon.github.io/ms) and a [picross variant](https://kinuthedragon.github.io/DungeonsAndDiagrams)) (also there's this [wavetapper variant](https://www.youtube.com/watch?v=dL4eyjArn7I))"
+	},
+	{
+		link: "https://cendyne.dev",
+		title: "cendyne",
+		content: "cryptography oriented blog / i learned about ecdh for tor here"
+	},
+	{
+		link: "https://xeiaso.net",
+		title: "xe iaso",
+	},
+	{
+		link: "https://l.1ue999.com",
+		title: "liirios",
+		content: "hi liirios"
+	},
+	{
+		link: "https://infradragon.com",
+		title: "infradragon",
+		content: "five. hundred. links ."
+	},
+	{
+		link: "https://kazani.dev",
+		title: "kazani",
+		content: "intersecting interests that's all"
+	},
+	{
+		link: "https://lyra.horse",
+		title: "lyra.horse",
+		content: "there's cool stuff here like a [js crossword](https://lyra.horse/fun/jscrossword)"
+	},
+	{
+		link: "https://spax.zone",
+		title: "<img src = \"https://spax.zone/buttons/spaxdotzone.gif\">",
+	},
+	{
+		link: "https://beepi.ng",
+		title: "<img src = \"https://beepi.ng/88x31.png\" width = \"88\" height = \"31\" alt = \"unnick\">",
 	},
 ]
