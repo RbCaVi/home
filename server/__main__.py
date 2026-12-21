@@ -54,7 +54,7 @@ class MyHandler(http.server.BaseHTTPRequestHandler):
         if 'generators' in sys.modules:
             del sys.modules['generators']
         import generators
-        generators.base = "%s:%s" % (self.headers['Host'], serverPort)
+        generators.base = "%s" % self.headers['Host']
         try:
             print("trying", path)
             if path in generators.generatedfiles():
