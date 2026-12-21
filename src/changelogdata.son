@@ -1,6 +1,15 @@
 [
 	{
-		date: "may 27 2025 (5/27/2025 AD)",
+		date: "dec 20 2026 (12/20/2026 AD)",
+		content: """
+			hi i added a bunch of <a href = "links" class = "red">outbound links</a><br>
+			and a new <a href = "https://github.com/RbCaVi/home/blob/main/server/transformer.py" class = "green">page generation code</a><br>
+			updated the index page a bit<br>
+			also there's this <a href = "webrtc1">webrtc</a> <a href = "webrtc2">thing</a> i was working on before / i don't know what's wrong with it / umm can you give me insight
+		"""
+	},
+	{
+		date: "sep 19 2025 (9/19/2025 AD)",
 		content: """
 			<span class = "red">RED</span><span class = "grey">:</span> description (unslashed less than three)
 		"""

@@ -32,3 +32,7 @@
     color: #ff05fb;
     font-weight: bold;
 }
+
+a:is(.blue, .green, .grey, .red, .orange, .white, .pink) {
+    font-weight: 1000;
+}
