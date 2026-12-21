@@ -32,6 +32,16 @@
 		title: "scoop games",
 		content: "go bother this guy (he made games)"
 	},
+	{
+		link: "https://www.youtube.com/watch?v=cMnuMjXeHrY",
+		title: "caftaphata",
+		content: "microtones demonstration with great animations <33"
+	},
+	{
+		link: "https://www.youtube.com/watch?v=UBhwla7_BdQ",
+		title: "tone palette",
+		content: "another microtones demonstration with great animations <33"
+	},
 	"<h2>engineer gaming</h2>",
 	{
 		link: "https://redinator2000.itch.io/roody2d",
@@ -230,6 +240,16 @@
 		link: "https://l.1ue999.com",
 		title: "liirios",
 		content: "hi liirios"
+	},
+	{
+		link: "https://starmathcat.carrd.co",
+		title: "starmathcat",
+		content: "math tutorial but it's a furry"
+	},
+	{
+		link: "https://staravali.neocities.org/todd",
+		title: "todd avali memorial",
+		content: "todda vlia menorial"
 	},
 	{
 		link: "https://infradragon.com",
